@@ -1,0 +1,35 @@
+<aura:component access="global">
+    <aura:attribute name="discountPercentage" type="Decimal" default="20"/>
+    <aura:attribute name="approvalThreshold" type="Decimal" default="15"/>
+    <aura:attribute name="suggestedStatus" type="String" default=""/>
+    <aura:handler name="init" value="{!this}" action="{!c.calculateStatus}"/>
+
+    <lightning:card title="Manual Discount Approval">
+        <div class="slds-p-around_medium">
+            <lightning:input
+                type="number"
+                name="discountPercentage"
+                label="Discount Percentage"
+                value="{!v.discountPercentage}"
+                min="0"
+                max="100"
+                step="0.01"
+                onchange="{!c.calculateStatus}"/>
+            <lightning:input
+                type="number"
+                name="approvalThreshold"
+                label="Approval Threshold (%)"
+                value="{!v.approvalThreshold}"
+                min="0"
+                max="100"
+                step="0.01"
+                onchange="{!c.calculateStatus}"/>
+            <div class="slds-m-top_medium">
+                <p><strong>Suggested Status:</strong> {!v.suggestedStatus}</p>
+                <p class="slds-text-color_weak">
+                    This example displays a suggested status only. It does not save an approval decision.
+                </p>
+            </div>
+        </div>
+    </lightning:card>
+</aura:component>

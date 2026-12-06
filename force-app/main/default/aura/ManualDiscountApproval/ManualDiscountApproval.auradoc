@@ -1,0 +1,6 @@
+<aura:documentation>
+    <aura:description>
+        Example UI for comparing a discount percentage with a configured threshold.
+        The status is displayed in the component and is not saved to Salesforce.
+    </aura:description>
+</aura:documentation>

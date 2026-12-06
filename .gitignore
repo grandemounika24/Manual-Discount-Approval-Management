@@ -1,0 +1,18 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Local secrets / auth
+.env
+.env.*
+*.pem
+*.key
+sfdxAuthUrl.txt
+authFile.json
+
+# Local Salesforce CLI state
+.sf/
+.sfdx/
